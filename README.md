@@ -9,7 +9,13 @@
 
 ---
 
-![PalmTV 鸿蒙端界面：左侧直播画面，右侧频道网格，底部节目单](assets/screenshot.jpg)
+![移动端截图](assets/screenshot.jpg)
+
+*移动端截图*
+
+![TV 实拍](assets/tv.jpg)
+
+*TV 实拍*
 
 ## 亮点
 

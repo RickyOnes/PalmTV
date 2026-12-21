@@ -85,7 +85,7 @@
 | 项 | 值 |
 |---|---|
 | 版本 | **v3.12.12** |
-| 资产 | `PalmTV-android-3.12.12.apk` |
+| 资产 | <a href="https://github.com/RickyOnes/PalmTV/releases/download/v3.12.12/PalmTV-android-3.12.12.apk">PalmTV-android-3.12.12.apk</a> |
 | 大小 | 14.8 MB（15,566,897 B） |
 | 系统要求 | Android 7.0+；含 `arm64-v8a` / `armeabi-v7a` / `x86_64`（32 位电视也能装） |
 | 用法 | 下载 APK → 安装（首次允许“安装未知应用”）→ 打开即用；同签名可直接覆盖旧版 |
@@ -112,7 +112,7 @@
 | 项 | 值 |
 |---|---|
 | 版本 | **v3.11.24** |
-| 资产 | `PalmTV-windows-3.11.24.zip` |
+| 资产 | <a href="https://github.com/RickyOnes/PalmTV/releases/download/v3.11.24/PalmTV-windows-3.11.24.zip">PalmTV-windows-3.11.24.zip</a> |
 | 大小 | 91.6 MB（96,020,399 B） |
 | SHA-256 | `C10187C920475BB09FF72DD65A0C12CC9242F9F314B47A078D807C9DD6B1A4E2` |
 | 系统要求 | Windows 10 / 11 x64；**不需要 WebView2**（VLC 随包） |

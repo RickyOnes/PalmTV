@@ -107,8 +107,8 @@
 |---|---|
 | 版本 | **v3.12.29** |
 | 资产 | <a href="https://github.com/RickyOnes/PalmTV/releases/download/v3.12.29/PalmTV-v3.12.29-android.apk">PalmTV-v3.12.29-android.apk</a> |
-| 大小 | 16.5 MB（17,272,658 B） |
-| SHA-256 | `88DDAAB9E9BA5C36957507739A3608C120CD0A4E05EC5C0DCA6E54D34986C040` |
+| 大小 | 16.5 MB（17,272,909 B） |
+| SHA-256 | `D66CF29EEBCB457D33008F3D4897FA4715E5F6C4DFB14D9441C4AD20086D4BDF` |
 | 系统要求 | Android 6.0+（API 23）；含 `arm64-v8a` / `armeabi-v7a`（32 位电视也能装） |
 | 用法 | 下载 APK → 安装（首次允许“安装未知应用”）→ 打开即用；同签名可直接覆盖旧版 |
 | 旧设备 | <a href="https://github.com/RickyOnes/PalmTV/releases/download/v3.12.29/PalmTV-v3.12.29-android5.apk">PalmTV-v3.12.29-android5.apk</a>（Android 5.0 / 5.1 专用，`armeabi-v7a`，15.6 MB；强制 TV 界面、免责声明弹窗 5 秒自动隐藏） |

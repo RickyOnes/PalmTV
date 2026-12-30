@@ -1,0 +1,14 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "掌上电视主模块",
+  "main": "",
+  "author": "RickyOne",
+  "license": "",
+  "dependencies": {
+    
+    
+    
+    "libpalmtv_napi.so": "file:./src/main/cpp/types/libpalmtv_napi"
+  }
+}

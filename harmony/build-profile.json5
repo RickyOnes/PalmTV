@@ -1,0 +1,93 @@
+{
+  "app": {
+    
+    
+    
+    
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "./Profile/YOUR_KEYSTORE.p12",
+          "storePassword": "YOUR_STORE_PASSWORD",
+          "keyAlias": "YOUR_KEY_ALIAS",
+          "keyPassword": "YOUR_KEY_PASSWORD",
+          "signAlg": "SHA256withECDSA",
+          "profile": "./Profile/YOUR_PROFILE.p7b",
+          "certpath": "./Profile/YOUR_CERT.cer"
+        }
+      }
+    ],
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    "products": [
+      {
+        "name": "default",
+        
+        "signingConfig": "default",
+        "targetSdkVersion": "6.1.1(24)",
+        "compatibleSdkVersion": "6.1.0(23)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      },
+      {
+        "name": "release",
+        
+        "signingConfig": "default",
+        "targetSdkVersion": "6.1.1(24)",
+        "compatibleSdkVersion": "6.1.0(23)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          },
+          
+          "nativeLib": {
+            "filter": {
+              "excludes": [
+                "**/x86_64/**"
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default",
+            "release"
+          ]
+        }
+      ]
+    }
+  ]
+}

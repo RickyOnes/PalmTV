@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    
+
+
+
+    <style name="Theme.PalmTV.Base" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0a0a0a</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:statusBarColor">#101010</item>
+        <item name="android:navigationBarColor">#101010</item>
+        
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:colorBackground">#0a0a0a</item>
+    </style>
+
+    <style name="Theme.PalmTV" parent="Theme.PalmTV.Base" />
+</resources>

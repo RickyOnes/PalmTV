@@ -1,0 +1,40 @@
+# ---------- 构建产物 ----------
+**/build/
+**/bin/
+**/obj/
+**/publish/
+**/desktop-release/
+**/.cxx/
+**/oh_modules/
+**/node_modules/
+**/.hvigor/
+**/.preview/
+harmony/entry/.cxx/
+
+# ---------- 密钥 / 签名（绝不上传） ----------
+harmony/Profile/
+**/*.p12
+**/*.p7b
+**/*.cer
+**/*.csr
+**/*.jks
+**/*.keystore
+Android/keystore.properties
+Android/local.properties
+
+# ---------- 资产（台标 / 图标包 / 运行期数据） ----------
+harmony/entry/src/main/resources/rawfile/
+windows/logos/
+common/assets/
+
+# ---------- 通用 ----------
+**/*.log
+**/*.apk
+**/*.hap
+**/*.app
+**/*.zip
+**/*.pdb
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -31,19 +31,19 @@
 
 ---
 
-## 当前版本：v3.12.29（2026-12-29）
+## 当前版本：v3.12.31（2026-12-31）
 
 | | Windows | Android | HarmonyOS |
 |---|---|---|---|
 | 界面 | C# / WPF | Kotlin / Compose（触摸 + 遥控器双形态） | ArkTS / ArkUI |
 | 播放内核 | 原生 LibVLC（随包，零外部依赖） | Media3 (ExoPlayer) | 原生 AVPlayer + XComponent |
 | 媒体处理 | 本地中转 + 原生解密 | 数据源层“边取边解” | 本地中转 + native 模块 |
-| 版本 | **3.12.29** | **3.12.29**（versionCode 3012029） | **3.12.29**（versionCode 3012029） |
+| 版本 | **3.12.31** | **3.12.31**（versionCode 3012031） | **3.12.31**（versionCode 3012031） |
 | 分发 | 解压即用 ZIP | APK（手机 + 电视同一个包） | 应用市场内测中 |
 
 > 本版**三端同步**：安卓正式包与 Windows 包均见下方「下载」；鸿蒙版同步更新，内测签名暂不提供公开安装包。
 
-### 本版重点（v3.12.29 · 三端）
+### 本版重点（v3.12.31 · 三端）
 
 - **自定义 IPTV 源全面升级**：
   - 编辑器重做，支持 **m3u 文本 / m3u 文件 / m3u 网址** 三种导入（Android / HarmonyOS / Windows 一致）；
@@ -105,13 +105,13 @@
 
 | 项 | 值 |
 |---|---|
-| 版本 | **v3.12.29** |
-| 资产 | <a href="https://github.com/RickyOnes/PalmTV/releases/download/v3.12.29/PalmTV-v3.12.29-android.apk">PalmTV-v3.12.29-android.apk</a> |
-| 大小 | 16.5 MB（17,275,291 B） |
-| SHA-256 | `A7971B1DFF826ECCBB68E509AE7A609792126FED98E0AE9FE0537D87C2CD097B` |
+| 版本 | **v3.12.31** |
+| 资产 | <a href="https://github.com/RickyOnes/PalmTV/releases/download/v3.12.31/PalmTV-v3.12.31-android.apk">PalmTV-v3.12.31-android.apk</a> |
+| 大小 | 16.5 MB（17,277,814 B） |
+| SHA-256 | `FDC59E2DD50248936E8B4D30FEAC70C87FBD9040303CA5CDF8ED485FF6B38356` |
 | 系统要求 | Android 6.0+（API 23）；含 `arm64-v8a` / `armeabi-v7a`（32 位电视也能装） |
 | 用法 | 下载 APK → 安装（首次允许“安装未知应用”）→ 打开即用；同签名可直接覆盖旧版 |
-| 旧设备 | <a href="https://github.com/RickyOnes/PalmTV/releases/download/v3.12.29/PalmTV-v3.12.29-android5.apk">PalmTV-v3.12.29-android5.apk</a>（Android 5.0 / 5.1 专用，`armeabi-v7a`，15.6 MB；强制 TV 界面、免责声明弹窗 5 秒自动隐藏） |
+| 旧设备 | <a href="https://github.com/RickyOnes/PalmTV/releases/download/v3.12.31/PalmTV-v3.12.31-android5.apk">PalmTV-v3.12.31-android5.apk</a>（Android 5.0 / 5.1 专用，`armeabi-v7a`，15.6 MB；强制 TV 界面、免责声明弹窗 5 秒自动隐藏） |
 
 在 Android TV / 电视盒子上会自动切成**遥控器界面**。键位（唯一原则：**控制条可见 ⇒ 方向键选按钮；控制条隐藏 ⇒ 方向键控播放**）：
 
@@ -134,10 +134,10 @@
 
 | 项 | 值 |
 |---|---|
-| 版本 | **v3.12.29** |
-| 资产 | <a href="https://github.com/RickyOnes/PalmTV/releases/download/v3.12.29/PalmTV-v3.12.29-win-x64.zip">PalmTV-v3.12.29-win-x64.zip</a> |
-| 大小 | 91.6 MB（96,095,657 B） |
-| SHA-256 | `B9FEC2FC73921072C7C07E8DBDCBD729E5FC77CA506A942AED79C77FF7D9EC52` |
+| 版本 | **v3.12.31** |
+| 资产 | <a href="https://github.com/RickyOnes/PalmTV/releases/download/v3.12.31/PalmTV-v3.12.31-win-x64.zip">PalmTV-v3.12.31-win-x64.zip</a> |
+| 大小 | 91.7 MB（96,109,445 B） |
+| SHA-256 | `067AC176D9D0B55E0B549131AF5CC5FAB196624FAF874802D538E6E207F5074D` |
 | 系统要求 | Windows 10 / 11 x64；**不需要 WebView2**（VLC 随包） |
 | 用法 | 解压到任意目录 → 双击 `WinPalmTV.exe` |
 
@@ -152,7 +152,7 @@
 
 ## 三次重大迭代
 
-| | 第一代 v1.0.x | 第二代 v1.1.0 → v1.1.8 | 第三代 v1.2.0 → v3.12.29（当前） |
+| | 第一代 v1.0.x | 第二代 v1.1.0 → v1.1.8 | 第三代 v1.2.0 → v3.12.31（当前） |
 |---|---|---|---|
 | 端数 | Windows 单端 | Windows + HarmonyOS | **Windows + Android + HarmonyOS** |
 | 播放方式 | 内嵌浏览器内核 + 网页播放器 | 原生内核（LibVLC / AVPlayer） | 原生内核（LibVLC / Media3 / AVPlayer） |
@@ -171,15 +171,15 @@
 改成“进程内本地 HTTP 中转 + 原生解密”。这一代同时把台标打包成单一容器文件、加入自定义 IPTV 源、
 首启免责声明、取流预检与无信号回退。代价是包体变大（自带播放器），换来“零外部依赖 + 故障面收敛”。
 
-**第三代（v1.2.0 → v3.12.29）—— 三端统一，补齐回看与时移。**
+**第三代（v1.2.0 → v3.12.31）—— 三端统一，补齐回看与时移。**
 新增 Android 端（手机与电视同一个包，自动切换触摸 / 遥控双界面），三端的文案、配色、节目条、
 节目单交互统一成一套规则；取流签名改为各端本地计算，加密频道改软解（SM4-CBC）；
 鸿蒙侧 native 精简为单个模块；节目单从“当天”扩到 10 天，并加入回看、时移、自动接档。
-当前 **v3.12.29** 就是这一代的稳定版（三端统一版本号）。
+当前 **v3.12.31** 就是这一代的稳定版（三端统一版本号）。
 
 ---
 
-## 功能一览（v3.12.29）
+## 功能一览（v3.12.31）
 
 **播放与取流**
 - 内置 79 个频道（央视 23 / 卫视 32 / 地方台 24），三端同一份清单
